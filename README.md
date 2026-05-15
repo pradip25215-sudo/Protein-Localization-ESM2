@@ -62,4 +62,4 @@ Lin et al. (2023). Evolutionary-scale prediction of atomic-level protein structu
 
 
 Pradip Palekar | MT25215 | M.Tech Computational Biology, IIIT Delhi
-pradip25215@iiitd.ac.inContentpdfpdfpdfMosquito_PLT_Pipeline_Report_new.docxdocxDSG_Final_PPT (3).pptxpptxGroup8_ACB.zipzipPradip_MT25215_assignment1 (1).RRpdfpdfpdfGroup8_ACB.zipzippdf1778853463195_best_model.ptpt1778853463199_Protein_Localization_ESM2.ipynbipynb1778853463200_README.md137 linesmd
+
